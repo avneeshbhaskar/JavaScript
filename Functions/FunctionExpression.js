@@ -10,5 +10,5 @@ sum = function(a,b){
 }
 sum(2,2);
 //they are functionExpression
-//and they are nameless function
+
  
